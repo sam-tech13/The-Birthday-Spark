@@ -34,6 +34,8 @@
                         </div>
 
 
+                        <div class="main-grid">
+
                         <!-- Stage holding the ducky companion, record player, and play button -->
                          <div class="turntable-stage">
 
@@ -78,8 +80,38 @@
                                         </button>
 
                                        </div>
+
+                                       <!-- Right-side track-list and Spotify player panel -->
+                                        <aside class="tracklist-panel">
+                                          <div class="tracklist-header">
+                                             <span>✨ TRACK-LIST ✨</span>
+                                             <span id="progressBadge">0 / 4 Listened</span>
+                                          </div>
+
+                                          <div class="track-list" id="trackList"></div>
+
+                                          <div class="spotify-box">
+                                             <div class="now-playing-label" id="nowPlayingTitle">🎵 Select a track</div>
+                                             <div id="spotifyEmbedWrap" class="spotify-embed-wrap"></div>
+
+                                             <button type="button" class="mark-listened-btn" id="markListenedBtn" disabled>
+                                                Mark Track Listened ✅ 
+                                             </button>
+                                             </div>
+
+                                             <button type="button" class="track-05-btn locked" id="track05Btn">
+                                                <span class="lock-icon" id="lockIcon">🔒</span>
+                                                <div class="track-05-text">
+                                                   <strong>05 Our Birthday 💖</strong>
+                                                   <small id="track05Sub">- Forever in Stereo -</small>
+                                                </div>
+                                             </button>
+
+                                             <p class="lock-hint" id="lockHint"></p>
+                                          </aside>
                                     </div>
 
+                                    <div>
                                  </main>
 
                                  <script src="script.js"></script> 
